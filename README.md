@@ -9,21 +9,28 @@
 1. 本地模拟传输的性能测试（时间单位为时隙）
 2. 实时视频采集的传输测试（底层通过UDPsocket，因此可在不同主机间通信，wifi/5G等均可）
 
+相关论文：
+
+[[1] 面向高突发的交织RLNC编译码研究[J]. 电子学报, 2025](https://www.ejournal.org.cn/zh/article/doi/10.12263/DZXB.20250080/)
+
+[[2] 面向卫星高突发信道的低时延QUIC-FEC研究
+[J]. 电子学报, 2026](面向卫星高突发信道的低时延QUIC-FEC研究.pdf)
+
+[[3] 基于加权优先级与数据包到达时间的MP-QUIC调度算法[J]. 电子学报, 2026](https://www.ejournal.org.cn/zh/article/doi/10.12263/DZXB.20251104/)
+
 目前**支持的码型**有：
 
 **1、FW_RLNC**，固定窗口的RLNC编码
 
-[[1] Caterpillar RLNC (CRLNC): A Practical Finite Sliding Window RLNC Approach](https://ieeexplore.ieee.org/document/8052109)
+[Caterpillar RLNC (CRLNC): A Practical Finite Sliding Window RLNC Approach](https://ieeexplore.ieee.org/document/8052109)
 
-[[2] Block or Convolutional AL-FEC Codes? A Performance Comparison for Robust Low-Latency Communications](https://hal.science/hal-01395937)
-
-（FW_RLNC可开启交织深度［v＞1］，提高恢复性能，具体可见相关论文[王威鹏, 陈平平 等. 面向高突发的交织RLNC编译码研究[J]. 电子学报, 2025, 53(07): 2167-2177. ](https://www.ejournal.org.cn/zh/article/doi/10.12263/DZXB.20250080/)
+[Block or Convolutional AL-FEC Codes? A Performance Comparison for Robust Low-Latency Communications](https://hal.science/hal-01395937)
 
 **2、IW_RLNC**，不限窗口长度的RLNC编码（靠反馈更新窗口）
 
-[[3] Design of FEC for Low Delay in 5G](https://ieeexplore.ieee.org/document/7981470)
+[Design of FEC for Low Delay in 5G](https://ieeexplore.ieee.org/document/7981470)
 
-[[4] On Streaming Coding for Low-Latency Packet Transmissions Over Highly Lossy Links](https://ieeexplore.ieee.org/document/9075270)
+[On Streaming Coding for Low-Latency Packet Transmissions Over Highly Lossy Links](https://ieeexplore.ieee.org/document/9075270)
 
 **3、RS**，里德-所罗门码
 
