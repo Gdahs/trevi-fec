@@ -1,22 +1,27 @@
 # Trevi-FEC（IVCL）
 
 本项目基于[trevi框架](https://github.com/MonadicLabs/trevi)修改
+
 目前**支持的码型**有：
 
-**FW_RLNC**，固定窗口的RLNC编码
+**1、FW_RLNC**，固定窗口的RLNC编码
+
 [[1] Caterpillar RLNC (CRLNC): A Practical Finite Sliding Window RLNC Approach](https://ieeexplore.ieee.org/document/8052109)
+
 [[2] Block or Convolutional AL-FEC Codes? A Performance Comparison for Robust Low-Latency Communications](https://hal.science/hal-01395937)
 
-**IW_RLNC**，不限窗口长度的RLNC编码（靠反馈更新窗口）：
+**2、IW_RLNC**，不限窗口长度的RLNC编码（靠反馈更新窗口）
+
 [[3] Design of FEC for Low Delay in 5G](https://ieeexplore.ieee.org/document/7981470)
+
 [[4] On Streaming Coding for Low-Latency Packet Transmissions Over Highly Lossy Links](https://ieeexplore.ieee.org/document/9075270)
 
-**RS**，里德-所罗门码
+**3、RS**，里德-所罗门码
 
 **编码策略示意图：**
-![[IMG_20260518_121250.png]]
+<img src="./images/IMG_20260518_121250.png">
 **解码策略示意图：**
-![[IMG_20260518_113210.jpg]]
+<img src="./images/IMG_20260518_113210.jpg">
 ### 配置环境
 
 目前该项目仅支持在linux系统下编译运行（已验证在Ubuntu20.04上运行没有问题）
