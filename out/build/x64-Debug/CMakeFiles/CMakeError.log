@@ -1,0 +1,20 @@
+Performing C++ SOURCE FILE Test COMPILER_SUPPORTS_CXX11 failed with the following output:
+Change Dir: C:/Users/Gdahs/Desktop/新建文件夹/trevi-RLNC-array-v4/out/build/x64-Debug/CMakeFiles/CMakeTmp
+
+Run Build Command(s):D:\VS2019\COMMON7\IDE\COMMONEXTENSIONS\MICROSOFT\CMAKE\Ninja\ninja.exe cmTC_8d4c0 && [1/2] Building CXX object CMakeFiles\cmTC_8d4c0.dir\src.cxx.obj
+cl: 命令行 warning D9002 :忽略未知选项“-std=c++11”
+[2/2] Linking CXX executable cmTC_8d4c0.exe
+
+
+Source file was:
+int main() { return 0; }
+Performing C++ SOURCE FILE Test COMPILER_SUPPORTS_CXX0X failed with the following output:
+Change Dir: C:/Users/Gdahs/Desktop/新建文件夹/trevi-RLNC-array-v4/out/build/x64-Debug/CMakeFiles/CMakeTmp
+
+Run Build Command(s):D:\VS2019\COMMON7\IDE\COMMONEXTENSIONS\MICROSOFT\CMAKE\Ninja\ninja.exe cmTC_8d8b8 && [1/2] Building CXX object CMakeFiles\cmTC_8d8b8.dir\src.cxx.obj
+cl: 命令行 warning D9002 :忽略未知选项“-std=c++0x”
+[2/2] Linking CXX executable cmTC_8d8b8.exe
+
+
+Source file was:
+int main() { return 0; }
