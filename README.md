@@ -2,6 +2,13 @@
 
 本项目基于[trevi框架](https://github.com/MonadicLabs/trevi)修改
 
+由福州大学物信学院IVCL实验室提供
+
+本项目主要支持两个功能：
+
+1. 进行本地模拟传输的性能测试（时间单位为时隙）
+2. 进行实时视频采集的传输测试（底层通过UDPsocket，因此可在不同主机间通信）
+
 目前**支持的码型**有：
 
 **1、FW_RLNC**，固定窗口的RLNC编码
@@ -9,6 +16,8 @@
 [[1] Caterpillar RLNC (CRLNC): A Practical Finite Sliding Window RLNC Approach](https://ieeexplore.ieee.org/document/8052109)
 
 [[2] Block or Convolutional AL-FEC Codes? A Performance Comparison for Robust Low-Latency Communications](https://hal.science/hal-01395937)
+
+（FW_RLNC可开启交织深度［v＞1］，提高恢复性能，具体可见相关论文[王威鹏, 陈平平 等. 面向高突发的交织RLNC编译码研究[J]. 电子学报, 2025, 53(07): 2167-2177. ](https://www.ejournal.org.cn/zh/article/doi/10.12263/DZXB.20250080/)
 
 **2、IW_RLNC**，不限窗口长度的RLNC编码（靠反馈更新窗口）
 
@@ -51,7 +60,6 @@ make
 
 编译好的程序位于build目录下的example文件夹内
 
-本项目主要支持两个功能：
 1. bench进行本地模拟传输的性能测试（时间单位为时隙）
 2. tx、rx进行实时视频采集的传输测试（底层通过UDPsocket，因此可在不同主机间通信）
 
